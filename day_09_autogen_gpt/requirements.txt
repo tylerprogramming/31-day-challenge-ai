@@ -14,7 +14,7 @@ docker==7.0.0
 faiss-cpu==1.8.0
 filelock==3.13.1
 FLAML==2.1.1
-fsspec==2024.2.0
+fsspec==2026.9.0
 GitPython==3.2.1
 googletrans==4.0.0rc1
 h11==0.16.0
