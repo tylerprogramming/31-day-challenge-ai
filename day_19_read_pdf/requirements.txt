@@ -106,7 +106,7 @@ pillow==13.0.0
 posthog==3.5.0
 proglog==0.1.10
 propcache==0.5.4
-protobuf==4.25.3
+protobuf==4.25.8
 psutil==5.9.8
 pulsar-client==3.4.0
 pyarrow==15.0.1
